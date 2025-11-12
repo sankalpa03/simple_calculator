@@ -87,7 +87,6 @@ function backspace() {
     }
 }
 
-// NEW: Functions to handle active operator styling
 function clearActiveOperator() {
     const activeOperators = document.querySelectorAll('.operator-active');
     activeOperators.forEach(op => op.classList.remove('operator-active'));
