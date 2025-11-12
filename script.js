@@ -39,12 +39,10 @@ function handleOperator(nextOperator) {
     const { firstOperand, displayValue, operator } = calculator;
     const inputValue = parseFloat(displayValue);
 
-    // If there's an operator and we're waiting for the second operand,
-    // it means the user clicked another operator. Update the operator
-    // and highlight the new one.
+   
     if (operator && calculator.waitingForSecondOperand) {
         calculator.operator = nextOperator;
-        highlightActiveOperator(nextOperator); // Highlight the newly clicked operator
+        highlightActiveOperator(nextOperator); 
         return;
     }
 
@@ -75,7 +73,7 @@ function resetCalculator() {
     calculator.firstOperand = null;
     calculator.waitingForSecondOperand = false;
     calculator.operator = null;
-    clearActiveOperator(); // Clear active operator on AC
+    clearActiveOperator(); 
 }
 
 function backspace() {
@@ -96,7 +94,7 @@ function clearActiveOperator() {
 }
 
 function highlightActiveOperator(operatorValue) {
-    clearActiveOperator(); // Always clear previous active before setting new one
+    clearActiveOperator(); 
     const operatorButton = document.querySelector(`.operator[value="${operatorValue}"]`);
     if (operatorButton) {
         operatorButton.classList.add('operator-active');
@@ -113,10 +111,10 @@ keys.addEventListener('click', (event) => {
     }
 
     if (target.classList.contains('operator')) {
-        // Ensure equals sign also clears the active state
+       
         if (target.value === '=') {
             handleOperator(target.value);
-            clearActiveOperator(); // Equals clears the active operator state
+            clearActiveOperator(); 
         } else {
             handleOperator(target.value);
         }
