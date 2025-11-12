@@ -1,5 +1,5 @@
 html {
-    font-size: 62.5%; /* 1rem = 10px */
+    font-size: 62.5%;
     box-sizing: border-box;
 }
 
@@ -15,84 +15,84 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    font-family: 'Poppins', sans-serif; /* Modern font */
+    font-family: 'Poppins', sans-serif; 
     color: #e0e0e0;
     overflow: hidden;
 }
 
 .calculator {
-    border-radius: 30px; /* Even more rounded corners */
+    border-radius: 30px; 
     position: relative;
     width: 380px;
-    padding: 30px; /* More padding */
-    background: linear-gradient(145deg, #aa9f9f, #1f1f1f); /* Deeper inner gradient */
+    padding: 30px; 
+    background: linear-gradient(145deg, #aa9f9f, #1f1f1f); 
     box-shadow:
-        15px 15px 30px rgba(17, 16, 16, 0.7), /* Stronger, softer outer shadow */
-        -15px -15px 30px rgba(40, 40, 40, 0.4); /* Light source effect */
+        15px 15px 30px rgba(17, 16, 16, 0.7),
+        -15px -15px 30px rgba(40, 40, 40, 0.4); 
     display: flex;
     flex-direction: column;
-    gap: 20px; /* More spacing */
+    gap: 20px; 
 }
 
 .calculator-screen {
-    width: calc(100% - 30px); /* Adjust for padding */
-    font-size: 5.8rem; /* Larger display text */
-    height: 110px; /* Taller display */
+    width: calc(100% - 30px); 
+    font-size: 5.8rem; 
+    height: 110px; 
     border: none;
-    background-color: #1a1a1a; /* Very dark display background */
-    color: #00ff99; /* Brighter neon green */
+    background-color: #1a1a1a; 
+    color: #00ff99; 
     text-align: right;
     padding: 20px 15px;
-    border-radius: 20px; /* More rounded screen corners */
+    border-radius: 20px; 
     box-shadow: inset 5px 5px 10px rgba(0, 0, 0, 0.6),
-                inset -5px -5px 10px rgba(40, 40, 40, 0.2); /* Deeper inset shadow */
+                inset -5px -5px 10px rgba(40, 40, 40, 0.2); 
     letter-spacing: 2px;
     font-weight: 300;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: clip;
-    transition: all 0.2s ease-in-out; /* Smooth transition for display */
+    transition: all 0.2s ease-in-out; 
 }
 
 .calculator-keys {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    grid-gap: 15px; /* More prominent gap */
+    grid-gap: 15px;
     padding-top: 10px;
 }
 
 button {
-    height: 75px; /* Taller buttons */
-    background: linear-gradient(145deg, #3a3a3a, #2a2a2a); /* Button gradient */
+    height: 75px; 
+    background: linear-gradient(145deg, #3a3a3a, #2a2a2a); 
     border: none;
-    border-radius: 15px; /* More rounded buttons */
+    border-radius: 15px; 
     font-size: 2.8rem;
     color: #e0e0e0;
     cursor: pointer;
     transition: all 0.2s ease-in-out;
     box-shadow: 7px 7px 15px rgba(0, 0, 0, 0.4),
-                -7px -7px 15px rgba(50, 50, 50, 0.2); /* Neumorphism-like shadow */
+                -7px -7px 15px rgba(50, 50, 50, 0.2); 
     outline: none;
     font-weight: 400;
 }
 
 button:hover {
-    background: linear-gradient(145deg, #4c4c4c, #3c3c3c); /* Lighter gradient on hover */
+    background: linear-gradient(145deg, #4c4c4c, #3c3c3c); 
     color: #ffffff;
-    transform: translateY(-3px) scale(1.02); /* More pronounced lift */
+    transform: translateY(-3px) scale(1.02); 
     box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5),
                 -10px -10px 20px rgba(60, 60, 60, 0.3);
 }
 
 button:active {
     box-shadow: inset 5px 5px 10px rgba(0, 0, 0, 0.5),
-                inset -5px -5px 10px rgba(50, 50, 50, 0.2); /* Deeper pressed effect */
+                inset -5px -5px 10px rgba(50, 50, 50, 0.2); 
     transform: translateY(0) scale(1);
-    background: linear-gradient(145deg, #2a2a2a, #3a3a3a); /* Inverted gradient for press */
+    background: linear-gradient(145deg, #2a2a2a, #3a3a3a); 
 }
 
 .operator {
-    background: linear-gradient(145deg, #ff8c00, #e67e00); /* Darker orange gradient */
+    background: linear-gradient(145deg, #ff8c00, #e67e00); 
     color: #fff;
     font-weight: 500;
 }
@@ -101,17 +101,17 @@ button:active {
     background: linear-gradient(145deg, #ffa020, #ff8c00);
 }
 
-/* NEW: Style for active operator */
+
 .operator-active {
-    background: linear-gradient(145deg, #a7d900, #739900); /* A distinct green for active operator */
+    background: linear-gradient(145deg, #a7d900, #739900); 
     color: #fff;
     box-shadow: inset 5px 5px 10px rgba(0, 0, 0, 0.5),
-                inset -5px -5px 10px rgba(180, 220, 0, 0.3); /* Inset shadow to make it appear pressed */
-    transform: translateY(0) scale(1); /* Ensure it doesn't lift */
+                inset -5px -5px 10px rgba(180, 220, 0, 0.3); 
+    transform: translateY(0) scale(1); 
 }
 
 .operator-active:hover {
-    background: linear-gradient(145deg, #b0e600, #a7d900); /* Slightly lighter on hover */
+    background: linear-gradient(145deg, #b0e600, #a7d900); 
     box-shadow: inset 5px 5px 10px rgba(0, 0, 0, 0.5),
                 inset -5px -5px 10px rgba(180, 220, 0, 0.3);
     transform: translateY(0) scale(1);
@@ -119,7 +119,7 @@ button:active {
 
 
 .equal-sign {
-    background: linear-gradient(145deg, #28a745, #1f7d35); /* Darker green gradient */
+    background: linear-gradient(145deg, #28a745, #1f7d35); 
     grid-column: -2 / -1;
     grid-row: 3 / span 4;
     font-size: 3.8rem;
@@ -132,7 +132,7 @@ button:active {
 }
 
 .all-clear {
-    background: linear-gradient(145deg, #e74c3c, #c0392b); /* Darker red gradient */
+    background: linear-gradient(145deg, #e74c3c, #c0392b); 
     color: #fff;
     font-weight: 500;
 }
@@ -142,7 +142,7 @@ button:active {
 }
 
 .backspace {
-    background: linear-gradient(145deg, #5c5c5c, #4a4a4a); /* Greyish gradient */
+    background: linear-gradient(145deg, #5c5c5c, #4a4a4a); 
     color: #fff;
     font-weight: 500;
     font-size: 2.2rem;
